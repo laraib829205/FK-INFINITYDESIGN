@@ -1,0 +1,1034 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f5f2ec" />
+  <meta
+    name="description"
+    content="FK INFINITY DESIGN creates thoughtful interiors and striking exteriors, tailored to the way you live."
+  />
+  <title>FK INFINITY DESIGN — Spaces with a Point of View</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <style>
+    :root {
+      --paper: #f5f2ec;
+      --ink: #20231f;
+      --muted: #73756e;
+      --green: #475b49;
+      --green-dark: #354638;
+      --line: rgba(32, 35, 31, 0.14);
+      --white: #fffefa;
+      --serif: "Playfair Display", Georgia, serif;
+      --sans: "DM Sans", Arial, sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font: inherit;
+    }
+
+    img {
+      display: block;
+      width: 100%;
+      object-fit: cover;
+    }
+
+    .container {
+      width: min(1180px, calc(100% - 64px));
+      margin: 0 auto;
+    }
+
+    .topbar {
+      min-height: 36px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: var(--green-dark);
+      color: white;
+      font-size: 11px;
+      letter-spacing: 0.16em;
+      text-align: center;
+      text-transform: uppercase;
+    }
+
+    header {
+      position: relative;
+      z-index: 10;
+      background: var(--paper);
+    }
+
+    .nav {
+      min-height: 86px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-mark {
+      width: 39px;
+      height: 39px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--green);
+      color: var(--green);
+      font-family: var(--serif);
+      font-size: 16px;
+      letter-spacing: -0.08em;
+    }
+
+    .brand-name {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      line-height: 1.5;
+    }
+
+    .brand-name span {
+      display: block;
+      color: var(--muted);
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: 0.22em;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 34px;
+      color: #4f514b;
+      font-size: 12px;
+    }
+
+    .nav-links a:not(.nav-cta):hover,
+    footer a:hover {
+      color: var(--green);
+    }
+
+    .nav-cta,
+    .button {
+      display: inline-flex;
+      min-height: 46px;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      padding: 0 20px;
+      background: var(--green);
+      color: white;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.07em;
+      transition: background 180ms ease, transform 180ms ease;
+    }
+
+    .nav-cta:hover,
+    .button:hover {
+      background: var(--green-dark);
+      transform: translateY(-2px);
+    }
+
+    .menu-toggle {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border: 1px solid var(--line);
+      background: transparent;
+      color: var(--ink);
+      cursor: pointer;
+    }
+
+    .hero {
+      min-height: 610px;
+      display: grid;
+      grid-template-columns: 0.92fr 1.08fr;
+      gap: 46px;
+      align-items: center;
+      padding: 58px 0 72px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--green);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      width: 27px;
+      height: 1px;
+      background: currentColor;
+      content: "";
+    }
+
+    h1,
+    h2,
+    h3,
+    p {
+      margin-top: 0;
+    }
+
+    h1 {
+      max-width: 550px;
+      margin: 22px 0 20px;
+      font-family: var(--serif);
+      font-size: clamp(48px, 6vw, 78px);
+      font-weight: 500;
+      letter-spacing: -0.055em;
+      line-height: 1.02;
+    }
+
+    h1 em {
+      color: var(--green);
+      font-weight: 500;
+    }
+
+    .hero-copy {
+      max-width: 420px;
+      margin-bottom: 28px;
+      color: var(--muted);
+      font-size: 14px;
+      line-height: 1.9;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .text-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: var(--ink);
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 0.05em;
+    }
+
+    .text-link span {
+      color: var(--green);
+      font-size: 17px;
+      transition: transform 180ms ease;
+    }
+
+    .text-link:hover span {
+      transform: translateX(4px);
+    }
+
+    .hero-image-wrap {
+      position: relative;
+      min-height: 470px;
+    }
+
+    .hero-image {
+      position: absolute;
+      inset: 0 20px 20px 0;
+      height: calc(100% - 20px);
+      background: #d6d1c7;
+      object-position: center;
+    }
+
+    .image-caption {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 210px;
+      padding: 21px 22px;
+      background: var(--white);
+      box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+    }
+
+    .image-caption strong {
+      display: block;
+      margin-bottom: 6px;
+      font-family: var(--serif);
+      font-size: 19px;
+      font-weight: 500;
+    }
+
+    .image-caption span {
+      color: var(--muted);
+      font-size: 10px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .hero-note {
+      position: absolute;
+      top: 16px;
+      right: 0;
+      color: var(--green);
+      font-size: 9px;
+      letter-spacing: 0.18em;
+      writing-mode: vertical-rl;
+      text-transform: uppercase;
+    }
+
+    .intro-strip {
+      border-top: 1px solid var(--line);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .intro-inner {
+      min-height: 112px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      align-items: center;
+      gap: 24px;
+    }
+
+    .intro-item {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .intro-number {
+      color: var(--green);
+      font-family: var(--serif);
+      font-size: 25px;
+    }
+
+    .intro-item p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.6;
+    }
+
+    .intro-item strong {
+      display: block;
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+    }
+
+    section {
+      scroll-margin-top: 30px;
+    }
+
+    .section {
+      padding: 110px 0;
+    }
+
+    .section-heading {
+      display: flex;
+      align-items: end;
+      justify-content: space-between;
+      gap: 30px;
+      margin-bottom: 42px;
+    }
+
+    .section-heading h2 {
+      max-width: 570px;
+      margin: 15px 0 0;
+      font-family: var(--serif);
+      font-size: clamp(35px, 4vw, 52px);
+      font-weight: 500;
+      letter-spacing: -0.04em;
+      line-height: 1.12;
+    }
+
+    .section-heading > p {
+      max-width: 330px;
+      margin-bottom: 4px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .service-card {
+      min-height: 356px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 30px;
+      background: var(--white);
+      border: 1px solid rgba(32, 35, 31, 0.06);
+      transition: transform 200ms ease, box-shadow 200ms ease;
+    }
+
+    .service-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 18px 40px rgba(40, 42, 37, 0.08);
+    }
+
+    .service-icon {
+      width: 46px;
+      height: 46px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--line);
+      color: var(--green);
+      font-family: var(--serif);
+      font-size: 20px;
+    }
+
+    .service-card h3 {
+      margin: 0 0 11px;
+      font-family: var(--serif);
+      font-size: 25px;
+      font-weight: 500;
+    }
+
+    .service-card p {
+      max-width: 290px;
+      margin-bottom: 20px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.8;
+    }
+
+    .service-card .text-link {
+      font-size: 10px;
+      text-transform: uppercase;
+    }
+
+    .portfolio {
+      background: #eae7df;
+    }
+
+    .portfolio-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 20px;
+    }
+
+    .project {
+      position: relative;
+      min-height: 420px;
+      overflow: hidden;
+      background: #c9c4b8;
+    }
+
+    .project img {
+      position: absolute;
+      inset: 0;
+      height: 100%;
+      transition: transform 500ms ease;
+    }
+
+    .project:hover img {
+      transform: scale(1.035);
+    }
+
+    .project:nth-child(2) {
+      min-height: 420px;
+    }
+
+    .project-overlay {
+      position: absolute;
+      inset: 35% 0 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: end;
+      padding: 28px;
+      background: linear-gradient(transparent, rgba(15, 20, 15, 0.66));
+      color: white;
+    }
+
+    .project-overlay span {
+      margin-bottom: 8px;
+      font-size: 9px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+    }
+
+    .project-overlay h3 {
+      margin: 0;
+      font-family: var(--serif);
+      font-size: 29px;
+      font-weight: 500;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.05fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-photo {
+      position: relative;
+      min-height: 450px;
+    }
+
+    .about-photo img {
+      position: absolute;
+      inset: 0 28px 28px 0;
+      width: calc(100% - 28px);
+      height: calc(100% - 28px);
+    }
+
+    .about-photo::after {
+      position: absolute;
+      right: 0;
+      bottom: 0;
+      width: 48%;
+      height: 43%;
+      border: 1px solid var(--green);
+      content: "";
+      z-index: -1;
+    }
+
+    .about-copy h2 {
+      margin: 17px 0 20px;
+      font-family: var(--serif);
+      font-size: clamp(37px, 4vw, 54px);
+      font-weight: 500;
+      letter-spacing: -0.04em;
+      line-height: 1.1;
+    }
+
+    .about-copy p {
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.9;
+    }
+
+    .about-copy .button {
+      margin-top: 12px;
+    }
+
+    .contact {
+      padding: 75px 0;
+      background: var(--green-dark);
+      color: white;
+    }
+
+    .contact-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 35px;
+    }
+
+    .contact .eyebrow {
+      color: #d2d8ca;
+    }
+
+    .contact h2 {
+      max-width: 620px;
+      margin: 17px 0 0;
+      font-family: var(--serif);
+      font-size: clamp(38px, 5vw, 61px);
+      font-weight: 500;
+      letter-spacing: -0.045em;
+      line-height: 1.1;
+    }
+
+    .contact .button {
+      flex-shrink: 0;
+      background: var(--paper);
+      color: var(--ink);
+    }
+
+    .contact .button:hover {
+      background: white;
+    }
+
+    footer {
+      padding: 34px 0;
+      background: var(--paper);
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 25px;
+    }
+
+    .footer-copy {
+      color: var(--muted);
+      font-size: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 22px;
+      color: #4f514b;
+      font-size: 11px;
+    }
+
+    .whatsapp {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 20;
+      width: 52px;
+      height: 52px;
+      display: grid;
+      place-items: center;
+      border-radius: 50%;
+      background: #287c51;
+      color: white;
+      box-shadow: 0 7px 22px rgba(0, 0, 0, 0.2);
+      transition: transform 180ms ease;
+    }
+
+    .whatsapp:hover {
+      transform: translateY(-3px);
+    }
+
+    .whatsapp svg {
+      width: 24px;
+      height: 24px;
+      fill: currentColor;
+    }
+
+    @media (max-width: 800px) {
+      .container {
+        width: min(100% - 40px, 600px);
+      }
+
+      .nav {
+        min-height: 72px;
+      }
+
+      .menu-toggle {
+        display: grid;
+        place-items: center;
+      }
+
+      .nav-links {
+        position: absolute;
+        top: 72px;
+        right: 0;
+        left: 0;
+        display: none;
+        align-items: stretch;
+        gap: 0;
+        padding: 12px 20px 22px;
+        background: var(--paper);
+        border-bottom: 1px solid var(--line);
+      }
+
+      .nav-links.open {
+        display: flex;
+        flex-direction: column;
+      }
+
+      .nav-links > a:not(.nav-cta) {
+        padding: 13px 0;
+      }
+
+      .nav-cta {
+        margin-top: 9px;
+      }
+
+      .hero {
+        min-height: auto;
+        grid-template-columns: 1fr;
+        gap: 38px;
+        padding: 64px 0 55px;
+      }
+
+      .hero-image-wrap {
+        min-height: 390px;
+      }
+
+      .intro-inner {
+        grid-template-columns: 1fr;
+        gap: 18px;
+        padding: 24px 0;
+      }
+
+      .section {
+        padding: 76px 0;
+      }
+
+      .section-heading {
+        align-items: start;
+        flex-direction: column;
+        gap: 12px;
+        margin-bottom: 30px;
+      }
+
+      .services-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .service-card {
+        min-height: 285px;
+      }
+
+      .portfolio-grid,
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .project,
+      .project:nth-child(2) {
+        min-height: 340px;
+      }
+
+      .about-grid {
+        gap: 44px;
+      }
+
+      .about-photo {
+        min-height: 370px;
+      }
+
+      .contact-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .container {
+        width: calc(100% - 36px);
+      }
+
+      .topbar {
+        min-height: 32px;
+        font-size: 9px;
+      }
+
+      h1 {
+        font-size: 51px;
+      }
+
+      .hero-image-wrap {
+        min-height: 310px;
+      }
+
+      .image-caption {
+        width: 180px;
+        padding: 16px;
+      }
+
+      .hero-actions {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 16px;
+      }
+
+      .footer-inner {
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      .footer-links {
+        flex-wrap: wrap;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="topbar">Thoughtful spaces. Beautifully brought to life.</div>
+
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#home" aria-label="FK Infinity Design home">
+        <span class="brand-mark">FK</span>
+        <span class="brand-name">
+          FK INFINITY DESIGN
+          <span>INTERIOR · EXTERIOR</span>
+        </span>
+      </a>
+
+      <button
+        class="menu-toggle"
+        type="button"
+        aria-label="Toggle navigation"
+        aria-expanded="false"
+        aria-controls="navigation"
+      >
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navigation" aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#work">Our work</a>
+        <a href="#about">About</a>
+        <a class="nav-cta" href="tel:+919102656711">Call us&nbsp; ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container hero" id="home">
+      <div>
+        <span class="eyebrow">Design that feels like you</span>
+        <h1>Spaces made for <em>living well.</em></h1>
+        <p class="hero-copy">
+          From the first sketch to the finishing touches, we create considered
+          interiors and memorable exteriors that feel like home.
+        </p>
+        <div class="hero-actions">
+          <a class="button" href="#work">Explore our work <span>↗</span></a>
+          <a class="text-link" href="tel:+919102656711">
+            +91-9102656711 <span>→</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrap">
+        <img
+          class="hero-image"
+          src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1400&q=85"
+          alt="Warm, contemporary living room with natural materials"
+        />
+        <span class="hero-note">Interiors with intention</span>
+        <div class="image-caption">
+          <strong>Quietly exceptional.</strong>
+          <span>Designed around your life</span>
+        </div>
+      </div>
+    </section>
+
+    <div class="intro-strip">
+      <div class="container intro-inner">
+        <div class="intro-item">
+          <span class="intro-number">01</span>
+          <p><strong>Made for you</strong>Every project starts with your story.</p>
+        </div>
+        <div class="intro-item">
+          <span class="intro-number">02</span>
+          <p><strong>Thoughtfully detailed</strong>Beauty in every considered choice.</p>
+        </div>
+        <div class="intro-item">
+          <span class="intro-number">03</span>
+          <p><strong>From concept to finish</strong>A seamless design journey.</p>
+        </div>
+      </div>
+    </div>
+
+    <section class="container section" id="services">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">What we do</span>
+          <h2>Designing every side of home.</h2>
+        </div>
+        <p>
+          A cohesive approach to the spaces you live in and the first impression
+          your home makes.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <span class="service-icon" aria-hidden="true">⌂</span>
+          <div>
+            <h3>Interior Design</h3>
+            <p>
+              Thoughtful layouts, beautiful materials and a personal point of
+              view—made to feel right for everyday life.
+            </p>
+            <a class="text-link" href="tel:+919102656711">Discuss your space <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <span class="service-icon" aria-hidden="true">⌁</span>
+          <div>
+            <h3>Exterior Design</h3>
+            <p>
+              Distinctive façades, considered finishes and welcoming outdoor
+              spaces that give your home its own character.
+            </p>
+            <a class="text-link" href="tel:+919102656711">Plan your exterior <span>→</span></a>
+          </div>
+        </article>
+
+        <article class="service-card">
+          <span class="service-icon" aria-hidden="true">✳</span>
+          <div>
+            <h3>Space Planning</h3>
+            <p>
+              A smarter flow for your home, balancing practical needs with
+              comfort, light and a sense of openness.
+            </p>
+            <a class="text-link" href="tel:+919102656711">Start a conversation <span>→</span></a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="portfolio section" id="work">
+      <div class="container">
+        <div class="section-heading">
+          <div>
+            <span class="eyebrow">A few possibilities</span>
+            <h2>Spaces with their own story.</h2>
+          </div>
+          <p>
+            Every project is different. The common thread is a clear vision,
+            considered details and a space that feels personal.
+          </p>
+        </div>
+
+        <div class="portfolio-grid">
+          <article class="project">
+            <img
+              src="https://images.unsplash.com/photo-1600210492493-0946911123ea?auto=format&fit=crop&w=1200&q=85"
+              alt="Serene modern living room in warm neutral tones"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span>Interior design</span>
+              <h3>A softer kind of modern</h3>
+            </div>
+          </article>
+
+          <article class="project">
+            <img
+              src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1200&q=85"
+              alt="Contemporary home exterior with a landscaped entrance"
+              loading="lazy"
+            />
+            <div class="project-overlay">
+              <span>Exterior design</span>
+              <h3>First impressions, reimagined</h3>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="container section about-grid" id="about">
+      <div class="about-photo">
+        <img
+          src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=85"
+          alt="Carefully layered interior with natural light and elegant finishes"
+          loading="lazy"
+        />
+      </div>
+
+      <div class="about-copy">
+        <span class="eyebrow">The way we see it</span>
+        <h2>Good design is personal.</h2>
+        <p>
+          At FK INFINITY DESIGN, we believe the best spaces do more than look
+          beautiful—they make everyday life feel a little better.
+        </p>
+        <p>
+          We listen first, then bring your ideas together with thoughtful
+          planning, a clear design direction and details chosen with care.
+        </p>
+        <a class="button" href="tel:+919102656711">Let’s talk about your project <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="container contact-inner">
+        <div>
+          <span class="eyebrow">Your next chapter starts here</span>
+          <h2>Have a space in mind? Let’s make it yours.</h2>
+        </div>
+        <a class="button" href="tel:+919102656711">Call +91-9102656711 <span>↗</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <a class="brand" href="#home" aria-label="FK Infinity Design home">
+        <span class="brand-mark">FK</span>
+        <span class="brand-name">
+          FK INFINITY DESIGN
+          <span>INTERIOR · EXTERIOR</span>
+        </span>
+      </a>
+      <span class="footer-copy">© <span id="year"></span> FK INFINITY DESIGN. All rights reserved.</span>
+      <div class="footer-links">
+        <a href="#services">Services</a>
+        <a href="#work">Our work</a>
+        <a href="tel:+919102656711">+91-9102656711</a>
+      </div>
+    </div>
+  </footer>
+
+  <a
+    class="whatsapp"
+    href="https://wa.me/919102656711"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Chat with FK Infinity Design on WhatsApp"
+  >
+    <svg viewBox="0 0 32 32" aria-hidden="true">
+      <path d="M16.04 3C8.87 3 3.04 8.82 3.04 15.99c0 2.29.6 4.52 1.75 6.48L3 29l6.71-1.76a13 13 0 0 0 6.32 1.61h.01c7.16 0 13-5.82 13-12.99A12.91 12.91 0 0 0 16.04 3Zm0 23.65h-.01c-1.97 0-3.9-.53-5.58-1.53l-.4-.24-3.98 1.04 1.06-3.87-.26-.4a10.58 10.58 0 0 1-1.63-5.66c0-5.87 4.8-10.65 10.8-10.65 2.85 0 5.53 1.11 7.55 3.13a10.58 10.58 0 0 1 3.13 7.55c0 5.87-4.8 10.63-10.68 10.63Zm5.88-7.97c-.32-.16-1.9-.94-2.2-1.05-.3-.1-.51-.16-.73.16-.21.32-.84 1.05-1.03 1.27-.19.21-.38.24-.7.08-.32-.16-1.35-.5-2.57-1.59-.95-.84-1.59-1.88-1.77-2.2-.19-.31-.02-.49.14-.65.14-.14.32-.38.48-.57.16-.19.21-.32.32-.54.1-.21.05-.4-.03-.56-.08-.16-.73-1.76-1-2.41-.26-.63-.53-.54-.73-.55h-.62c-.21 0-.56.08-.86.4-.3.32-1.12 1.1-1.12 2.68s1.14 3.11 1.3 3.32c.16.21 2.25 3.44 5.45 4.82.76.33 1.36.52 1.82.66.76.24 1.45.21 2 .13.61-.09 1.9-.78 2.16-1.54.27-.75.27-1.4.19-1.53-.08-.14-.29-.22-.61-.38Z" />
+    </svg>
+  </a>
+
+  <script>
+    const menuButton = document.querySelector(".menu-toggle");
+    const navigation = document.querySelector(".nav-links");
+
+    menuButton.addEventListener("click", () => {
+      const isOpen = navigation.classList.toggle("open");
+      menuButton.setAttribute("aria-expanded", String(isOpen));
+      menuButton.textContent = isOpen ? "×" : "☰";
+    });
+
+    navigation.querySelectorAll("a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navigation.classList.remove("open");
+        menuButton.setAttribute("aria-expanded", "false");
+        menuButton.textContent = "☰";
+      });
+    });
+
+    document.querySelector("#year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
